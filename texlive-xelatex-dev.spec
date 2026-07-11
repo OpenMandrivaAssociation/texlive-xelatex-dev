@@ -1,31 +1,32 @@
-Name:		texlive-xelatex-dev
-Version:	62145
-Release:	2
-Summary:	
+%global tl_name xelatex-dev
+%global tl_revision 71363
+
+Name:		texlive-%{tl_name}
+Version:	%{tl_revision}
+Release:	1
+Summary:	TeX Live package xelatex-dev
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/xelatex-dev
-License:	
-Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/xelatex-dev.r%{version}.tar.xz
+URL:		https://www.ctan.org/pkg/xelatex-dev
+License:	LPPL
+Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/xelatex-dev.r%{tl_revision}.tar.xz
 BuildArch:	noarch
-BuildRequires:	texlive-tlpkg
-Requires(pre):	texlive-tlpkg
-Requires(post):	texlive-kpathsea
+BuildSystem:	texlive
+Requires:	texlive(babel)
+Requires:	texlive(cm)
+Requires:	texlive(hyphen-base)
+Requires:	texlive(knuth-lib)
+Requires:	texlive(l3backend-dev)
+Requires:	texlive(l3kernel-dev)
+Requires:	texlive(latex-base-dev)
+Requires:	texlive(latex-firstaid-dev)
+Requires:	texlive(latex-fonts)
+Requires:	texlive(lm)
+Requires:	texlive(tex-ini-files)
+Requires:	texlive(unicode-data)
+Requires:	texlive(xelatex-dev.bin)
+Requires:	texlive(xetex)
+Provides:	texlive(%{tl_name}) = %{tl_revision}
 
 %description
+TeX Live package xelatex-dev.
 
-%prep
-%autosetup -p1 -c
-
-%build
-
-%install
-rm -rf tlpkg
-mkdir -p %{buildroot}%{_texmfdistdir}
-cp -a * %{buildroot}%{_texmfdistdir}
-
-%files
-
-%post -p %{_sbindir}/texlive.post
-
-%postun
-[ "$1" -eq 0 ] && %{_sbindir}/texlive.post
