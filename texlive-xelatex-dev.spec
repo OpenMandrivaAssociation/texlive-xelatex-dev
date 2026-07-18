@@ -1,5 +1,6 @@
 %global tl_name xelatex-dev
 %global tl_revision 71363
+%global tl_bin_links xelatex-dev:xetex
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
@@ -26,6 +27,8 @@ Requires:	texlive(unicode-data)
 Requires:	texlive(xelatex-dev.bin)
 Requires:	texlive(xetex)
 Provides:	texlive(%{tl_name}) = %{tl_revision}
+Provides:	texlive(%{tl_name}.bin) = %{tl_revision}
+Provides:	texlive-%{tl_name}.bin = %{EVRD}
 
 %description
 TeX Live package xelatex-dev.
