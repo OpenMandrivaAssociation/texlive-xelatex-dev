@@ -1,5 +1,5 @@
 %global tl_name xelatex-dev
-%global tl_revision 71363
+%global tl_revision 79947
 %global tl_bin_links xelatex-dev:xetex
 
 Name:		texlive-%{tl_name}
@@ -16,7 +16,6 @@ Requires:	texlive(babel)
 Requires:	texlive(cm)
 Requires:	texlive(hyphen-base)
 Requires:	texlive(knuth-lib)
-Requires:	texlive(l3backend-dev)
 Requires:	texlive(l3kernel-dev)
 Requires:	texlive(latex-base-dev)
 Requires:	texlive(latex-firstaid-dev)
@@ -26,8 +25,8 @@ Requires:	texlive(tex-ini-files)
 Requires:	texlive(unicode-data)
 Requires:	texlive(xelatex-dev.bin)
 Requires:	texlive(xetex)
-Provides:	texlive(%{tl_name}) = %{tl_revision}
-Provides:	texlive(%{tl_name}.bin) = %{tl_revision}
+Provides:	texlive(%{tl_name}) = %{version}
+Provides:	texlive(%{tl_name}.bin) = %{version}
 Provides:	texlive-%{tl_name}.bin = %{EVRD}
 
 %description
