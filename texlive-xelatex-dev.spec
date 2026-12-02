@@ -4,10 +4,10 @@
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
-Release:	1
+Release:	2
 Summary:	TeX Live package xelatex-dev
 Group:		Publishing
-URL:		https://www.ctan.org/pkg/xelatex-dev
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/xelatex-dev.r%{tl_revision}.tar.xz
 BuildArch:	noarch
